@@ -1,4 +1,11 @@
-# OpenShift Extension for Docker Desktop
+# OpenShift Extension for Docker Desktop (Deprecated)
+
+> [!WARNING]
+> **This extension is deprecated and is no longer maintained.** It will not receive new features, bug fixes, or updates.
+>
+> Everything this extension does — and more — is available in **[Podman Desktop](https://podman-desktop.io/)**, a free and open source container and Kubernetes tool for macOS, Windows, and Linux. With its built-in [OpenShift](https://podman-desktop.io/docs/openshift) support you can connect to the [Developer Sandbox](https://podman-desktop.io/docs/openshift/developer-sandbox), [OpenShift Local](https://podman-desktop.io/docs/openshift/openshift-local), [MicroShift](https://podman-desktop.io/docs/openshift/microshift) or any existing cluster, browse namespaces, push and deploy your images, create routes, and manage your workloads directly from the desktop.
+>
+> We recommend uninstalling this extension and switching to Podman Desktop.
 
 The _Red Hat OpenShift extension for Docker Desktop_ enables developers who are working with [OpenShift](https://www.redhat.com/en/technologies/cloud-computing/openshift) to deploy and test their applications from Docker Desktop with ease.
 
